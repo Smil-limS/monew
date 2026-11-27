@@ -6,6 +6,8 @@
 
 SB14 중급 프로젝트 · Team 01
 
+원본 레포지토리 : [SB14-GoS/sb14-monew-team01](https://github.com/SB14-GoS/sb14-monew-team01) · 협업 기록(Issue·PR) 보관본 : [docs/history](docs/history/README.md)
+
 ![Java](https://img.shields.io/badge/Java_17-007396?style=flat-square&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot_4.1-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 ![Spring Batch](https://img.shields.io/badge/Spring_Batch-6DB33F?style=flat-square&logo=spring&logoColor=white)
